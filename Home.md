@@ -1,2 +1,3 @@
-Welcome to the lastdream wiki!
+Welcome to the Lastdream wiki!
 
+Lastdream is a platform game. The player's goal is to reach the top level of the map by moving and jumping onto the map's obstacles. The player will not have lives or be able to be killed. If the player falls off of the obstacle, the player will fall and land on any obstacle in it's path down. Once the player reaches the top, the game will be over. The game will also keep track of how long it takes for the player to reach the top, and the leaderboard will be determined on how quickly the player reaches the top.
