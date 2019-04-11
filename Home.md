@@ -21,4 +21,15 @@ This app will consist of a single screen with a sidebar listing the controls. Ad
 <a href="https://imgur.com/y3iNLo6"><img src="https://i.imgur.com/y3iNLo6.png" title="source: imgur.com" /></a>
 
 ## Implementation and Timeline
-Day 1: Setup all necessary 
+Day 1: Learn all necessary tools needed to implement this game.
+Day 1.5: Start creating game board, sprite, and movement functions.
+Day 2: Complete physics and movement of sprite.
+Day 3: Make sure physics and game controls work properly.
+Day 3.5: Begin creating map.
+Day 4: Work on map.
+Day 5: Try to finish map. 
+
+## Bonus
+* Implement a clock that keeps track of how much time has passed.
+* Add music
+* Make map look awesome. 
