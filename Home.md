@@ -27,7 +27,7 @@ This app will consist of a single screen with a sidebar listing the controls. Ad
 3. Day 3: Make sure physics and game controls work properly.
 3. Day 3.5: Begin creating map.
 4. Day 4: Work on map.
-5. Day 5: Try to finish map. 
+
 
 ## Bonus
 * Implement a clock that keeps track of how much time has passed.
